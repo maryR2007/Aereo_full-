@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aereo Full — Agencia de viajes</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+<div class="container">
+<div class="brand">
+<!-- Inline logo.svg recomendado: logo-aereofull.svg -->
+<img src="avion.jpg" alt="Aereo Full" class="logo">
+<h1>AEREO FULL</h1>
+</div>
+
+<nav class="nav">
+<a href="#destinos">Destinos</a>
+<a href="#ofertas">Ofertas</a>
+<a href="#servicios">Servicios</a>
+<a href="#contacto" class="btn">Contáctanos</a>
+</nav>
+</div>
+</header>
+
+
+<main>
+<section class="hero">
+<div class="container hero-grid">
+<div class="hero-text">
+<h2>Viaja hoy. Vive historias mañana.</h2>
+<p>Encuentra vuelos, paquetes y experiencias diseñadas para ti. Ofertas especiales y asesoría personalizada.</p>
+<a href="#ofertas" class="btn large">Ver ofertas</a>
+</div>
+
+<div class="hero-image">
+<div class="card">
+<h3>Oferta destacada</h3>
+<p><strong>Madrid desde $499.000</strong> — Vuelo + hotel por tiempo limitado.</p>
+<a href="#contacto" class="btn">Reserva ahora</a>
+</div>
+</div>
+</div>
+</section>
+
+<section id="destinos" class="container section">
+<h3>Destinos populares</h3>
+<div class="grid">
+<article class="tile">🌴 <h4>Caribe</h4><p>Playas, resorts y relax.</p></article>
+<article class="tile">🏔️ <h4>Andes</h4><p>Aventuras y paisajes.</p></article>
+<article class="tile">🏙️ <h4>Europa</h4><p>Historia y cultura.</p></article>
+</div>
+</section>
+
+
+<section id="ofertas" class="container section">
+<h3>Ofertas</h3>
+<div class="cards">
+<div class="offer">
+<h4>Paquete Roma</h4>
+<p>7 días — Vuelo + Hotel desde $870.000</p>
+<button class="btn small" onclick="reserve('Paquete Roma')">Reservar</button>
+</div>
+
+<div class="offer">
+<h4>Escapada Cartagena</h4>
+<p>3 días — Todo incluido desde $153.000</p>
+<button class="btn small" onclick="reserve('Escapada Cartagena')">Reservar</button>
+</div>
+</div>
+</section>
+
+
+<section id="servicios" class="container section">
+<h3>Servicios</h3>
+<ul class="services">
+<li>⚡ Búsqueda de vuelos optimizada</li>
+<li>🧳 Paquetes a medida</li>
+<li>📑 Seguros y asistencia 24/7</li>
+</ul>
+</section>
+
+<section id="contacto" class="container section contact">
+<h3>Contacto</h3>
+<form id="contactForm">
+<input type="text" name="name" placeholder="Nombre" required>
+<input type="email" name="email" placeholder="Correo" required>
+<select name="topic">
+<option value="consulta">Consulta general</option>
+<option value="reserva">Reservar</option>
+</select>
+<textarea name="message" placeholder="Mensaje"></textarea>
+<button type="submit" class="btn">Enviar</button>
+</form>
+</section>
+</main>
+
+
+<footer class="site-footer">
+<div class="container">
+<p>© <span id="year"></span> Aereo Full — Hecho con pasión para viajeros. Creada por Maryana.</p>
+</div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
